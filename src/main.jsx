@@ -400,8 +400,11 @@ const projects = [
 
                 images: [
                     `${import.meta.env.BASE_URL}Waveform_1.png`,
+                    `${import.meta.env.BASE_URL}Waveform_2.png`,
+                    `${import.meta.env.BASE_URL}Schematic_1.png`,
                     `${import.meta.env.BASE_URL}Schematic_2.png`
                 ],
+
 
                 description: [
                     'Designed and implemented a 16-bit single-cycle processor using VHDL and Harvard architecture, supporting 11 MIPS-based instructions for arithmetic, memory access, branching, and control flow.',
