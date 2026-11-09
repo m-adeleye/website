@@ -401,8 +401,10 @@ const projects = [
                 images: [
                     `${import.meta.env.BASE_URL}Waveform_1.png`,
                     `${import.meta.env.BASE_URL}Waveform_2.png`,
+                    `${import.meta.env.BASE_URL}Waveform_3.png`,
                     `${import.meta.env.BASE_URL}Schematic_1.png`,
-                    `${import.meta.env.BASE_URL}Schematic_2.png`
+                    `${import.meta.env.BASE_URL}Schematic_2.png`,
+                    `${import.meta.env.BASE_URL}Schematic_3.png`
                 ],
 
 
@@ -650,7 +652,7 @@ function App() {
                     <span>
                         <span className="text-[#7ee2a0]">●</span> available for opportunities
                     </span>
-                    <span>portfolio / v1.0</span>
+                    <span>madeleye / v1.0</span>
                 </div>
 
                 <section className="overflow-hidden rounded-xl border border-[#34404c] bg-[#101318] shadow-[0_20px_80px_rgba(0,0,0,.35)]">
@@ -663,7 +665,7 @@ function App() {
                         </div>
 
                         <span className="text-xs text-slate-400">
-                            portfolio — ~/ {page}
+                            portfolio ~/ {page}
                         </span>
 
                         <Terminal size={16} className="text-slate-500" />
@@ -972,7 +974,7 @@ function App() {
                                                 className="inline-flex items-center gap-2 rounded-md border border-[#7ee2a0] bg-[#7ee2a0] px-4 py-3 text-sm font-semibold text-[#101318] transition-colors hover:bg-[#a0f0ba]"
                                             >
                                                 <Download size={17} />
-                                                Download Resumef
+                                                Download Resume
                                             </a>
 
                                         </div>
@@ -1216,7 +1218,7 @@ function App() {
                 </section>
 
                 <p className="mt-5 text-center text-xs text-slate-600">
-                    Designed like a terminal. Navigated like a website.
+                    © 2026 Marco Adeleye.
                 </p>
 
             </div>
