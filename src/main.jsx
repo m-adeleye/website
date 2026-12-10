@@ -160,6 +160,40 @@ const projects = [
         link: '',
         subprojects: [
             {
+                title: 'E-AWMN — Energy-Aware Warehouse Management Network',
+                organization: 'University of Guelph',
+                date: 'September 2026 – December 2026',
+                videos: [
+                    `${import.meta.env.BASE_URL}EAWMN_Demo_1.mp4`,
+                    `${import.meta.env.BASE_URL}EAWMN_Demo_2.mp4`
+                ],
+                description: [
+                    'Team of four building a wireless sensor network for warehouse robots. I was responsible for the software and algorithms.',
+
+                    'Six ESP32 nodes that talk only over BLE advertisements: three fixed tracker beacons, two small robot cars, and a sink that relays to a base station.',
+
+                    'Each car works out its own position from the beacons\' signal strength (RSSI): an EMA filter, a log-distance path-loss model, and a weighted least-squares search bounded to the 2 × 2 m grid, which stopped the position from jumping off the map.',
+
+                    'Each car calibrates every beacon at power-on from its known dock position, which removed differences of up to 14 dB between boards. Filtered range at 1 m stayed within 2 cm.',
+
+                    'Cars drive by dead reckoning, corrected by RSSI fixes after each move, which kept the dashboard position within about ±0.5 m of the real car.',
+
+                    'A Flask and Socket.IO dashboard sends each job to the nearest idle car that can finish the trip with 10% charge left. In a 21-job simulation, no robot dropped below that reserve.'
+                ],
+                stack: [
+                    'ESP32',
+                    'Embedded Firmware',
+                    'BLE',
+                    'RSSI Localization',
+                    'Wireless Sensor Networks',
+                    'Python',
+                    'Flask',
+                    'Socket.IO'
+                ],
+                link: ''
+            },
+
+            {
                 title: 'Multi-Camera Streaming & Rover Monitoring System',
                 organization: 'University of Guelph Robotics Team',
                 date: 'September 2025 – August 2026',
@@ -976,22 +1010,28 @@ function App() {
                                             {/* Project images or video */}
                                             <div className="flex flex-col gap-3">
 
-                                                {project.video ? (
+                                                {/* One video (video) or several (videos), stacked */}
+                                                {project.video || project.videos ? (
 
-                                                    <div className="overflow-hidden rounded-lg border border-[#34404c] bg-black">
-                                                        <video
-                                                            controls
-                                                            playsInline
-                                                            preload="metadata"
-                                                            poster={project.image || undefined}
-                                                            className="w-full aspect-video object-contain"
+                                                    (project.videos || [project.video]).map(video => (
+                                                        <div
+                                                            key={video}
+                                                            className="overflow-hidden rounded-lg border border-[#34404c] bg-black"
                                                         >
-                                                            <source
-                                                                src={project.video}
-                                                                type="video/mp4"
-                                                            />
-                                                        </video>
-                                                    </div>
+                                                            <video
+                                                                controls
+                                                                playsInline
+                                                                preload="metadata"
+                                                                poster={project.image || undefined}
+                                                                className="h-auto w-full"
+                                                            >
+                                                                <source
+                                                                    src={video}
+                                                                    type="video/mp4"
+                                                                />
+                                                            </video>
+                                                        </div>
+                                                    ))
 
                                                 ) : project.images ? (
 
