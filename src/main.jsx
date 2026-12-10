@@ -580,7 +580,7 @@ const experiences = [
         image: `${import.meta.env.BASE_URL}UGRT_Logo.jpg`,
 
         description: [
-            'Lead software development for the team\'s Mars rover, which runs ROS2 on an NVIDIA Jetson Orin.',
+            'Manage a software team of 15+ students building the ROS2 software for the team\'s Mars rover, which runs on an NVIDIA Jetson Orin.',
 
             'Built the base station: a NiceGUI and ROS2 dashboard showing telemetry, controller input, GPS, three live camera feeds, and competition tasks.',
 
