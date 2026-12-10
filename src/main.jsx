@@ -12,7 +12,8 @@ import {
     ExternalLink,
     Linkedin,
     Download,
-    Eye
+    Eye,
+    Bot
 } from 'lucide-react';
 
 import './index.css';
@@ -189,6 +190,38 @@ const projects = [
                     'Python',
                     'Flask',
                     'Socket.IO'
+                ],
+                link: ''
+            },
+
+            {
+                title: 'Autonomous Maze Robot with 6-DOF Arm',
+                organization: 'University of Guelph',
+                date: 'September 2026 – December 2026',
+                video: `${import.meta.env.BASE_URL}Autonomous_Maze_Robot_Run.mp4`,
+                description: [
+                    'Team of six building a fully autonomous robot that drives through a maze, stops at a traffic light, picks up a bottle with a 6-DOF arm, and brings it back to the start in under 3 minutes.',
+
+                    'Runs on an Arduino Mega with three ultrasonic sensors (one facing forward, two angled 60° to the sides). A PD controller (Kp = 3.0, Kd = 0.6) holds the robot 17 cm from a single wall, or centres it when both walls are in range.',
+
+                    'A colour sensor on the arm stops the robot after two consecutive red readings and restarts it after three green ones, so one bad reading can\'t trigger a stop.',
+
+                    'Arm poses are built from measured link lengths, converted from joint angles to servo PWM, and sent through a PCA9685 driver over I2C. The arm sweeps side to side until the colour sensor finds the bottle.',
+
+                    'Everything runs as one state machine: navigate, wait at the light, grab, turn 180°, retrace the route, drop off. Our best run took about 2 minutes with no wall contact.',
+
+                    'Custom circular chassis designed in SolidWorks and 3D-printed in PLA, built within a $200 parts budget.'
+                ],
+                stack: [
+                    'Arduino',
+                    'C++',
+                    'PD Control',
+                    'Ultrasonic Sensors',
+                    'I2C',
+                    'PWM',
+                    'State Machines',
+                    'SolidWorks',
+                    '3D Printing'
                 ],
                 link: ''
             },
@@ -430,6 +463,50 @@ const projects = [
                 ],
 
                 link: ''
+            },
+
+            {
+                title: 'FPGA Matrix Multiplication Accelerator (VHDL vs. HLS)',
+                organization: 'University of Guelph',
+                date: 'November 2026 – December 2026',
+
+                images: [
+                    `${import.meta.env.BASE_URL}Matrix_Board_Demo.jpg`,
+                    `${import.meta.env.BASE_URL}Matrix_Block_Diagram.png`,
+                    `${import.meta.env.BASE_URL}Matrix_FSM.png`,
+                    `${import.meta.env.BASE_URL}Matrix_Waveform.png`,
+                    `${import.meta.env.BASE_URL}Matrix_HLS_Speed_Area.png`,
+                    `${import.meta.env.BASE_URL}Matrix_HLS_Csim.png`,
+                    `${import.meta.env.BASE_URL}Matrix_Timing_Summary.png`,
+                    `${import.meta.env.BASE_URL}Matrix_Utilization.png`
+                ],
+
+                description: [
+                    'Team of four building a hardware accelerator that multiplies two 3×3 matrices of 6-bit values on a Nexys A7 (Artix-7) FPGA, written twice: by hand in VHDL and in C++ with Vivado HLS.',
+
+                    'VHDL version: one shared multiply-accumulate unit driven by a five-state FSM. You enter the matrices one element at a time on the board\'s switches and read the results in hex on the seven-segment display.',
+
+                    'Computes a full matrix in 91 clock cycles using 166 LUTs, 58 flip-flops, and no DSP blocks, and meets timing at 100 MHz with 1.67 ns of slack.',
+
+                    'HLS version: the same algorithm in C++, synthesized as 22 solutions with different directives (unrolling, pipelining, array partitioning, dataflow, inline) and checked against 502 test cases in C simulation and C/RTL co-simulation.',
+
+                    'Pipelining combined with array partitioning gave the best trade-off at 14 cycles and 3 DSPs. A fully parallel version produced a new matrix every clock cycle using 27 DSPs.',
+
+                    'Verified the VHDL design with testbenches and post-implementation timing simulation, and it gave correct results on the board with the TA\'s matrices during the demo.'
+                ],
+
+                stack: [
+                    'VHDL',
+                    'C++',
+                    'Vivado HLS',
+                    'Xilinx Vivado',
+                    'FPGA',
+                    'Nexys A7',
+                    'Finite State Machines',
+                    'Testbenches'
+                ],
+
+                link: ''
             }
         ]
     }
@@ -492,6 +569,36 @@ const experiences = [
             'Machine Learning',
             'Feature Engineering',
             'Data Processing'
+        ]
+    },
+
+    {
+        company: 'University of Guelph Robotics Team',
+        position: 'Software Lead',
+        location: 'Guelph, ON',
+        date: 'September 2025 – Present',
+        image: `${import.meta.env.BASE_URL}UGRT_Logo.jpg`,
+
+        description: [
+            'Lead software development for the team\'s Mars rover, which runs ROS2 on an NVIDIA Jetson Orin.',
+
+            'Built the base station: a NiceGUI and ROS2 dashboard showing telemetry, controller input, GPS, three live camera feeds, and competition tasks.',
+
+            'Wrote ROS2 control nodes for the 3-DOF arm (ODrive S1 motor controllers over CAN bus) and the claw (DYNAMIXEL servos over USB serial), both driven from an Xbox controller.',
+
+            'Integrated u-blox GNSS receivers for live rover position, waypoints, and path recording, and set up the Ubiquiti radio link between the base station and the rover.',
+
+            'Maintain the team\'s GitHub repository and the Docker Compose setup for ROS2 Humble, so every member works in the same environment.'
+        ],
+
+        stack: [
+            'ROS2',
+            'Python',
+            'Docker',
+            'NVIDIA Jetson',
+            'CAN bus',
+            'Linux',
+            'Team Leadership'
         ]
     },
 
@@ -785,18 +892,25 @@ function App() {
                                                 {/* Company logo */}
                                                 <div className="flex items-start justify-center">
 
-                                                    <button
-                                                        type="button"
-                                                        onClick={() => setExpandedImage(experience.image)}
-                                                        className="group relative flex w-full items-center justify-center overflow-hidden rounded-lg border border-[#34404c] bg-white p-5 cursor-zoom-in hover:border-[#7ee2a0] transition-colors"
-                                                    >
-                                                        <img
-                                                            src={experience.image}
-                                                            alt={`${experience.company} logo`}
-                                                            className="max-h-36 w-full object-contain"
-                                                            loading="lazy"
-                                                        />
-                                                    </button>
+                                                    {experience.image ? (
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => setExpandedImage(experience.image)}
+                                                            className="group relative flex w-full items-center justify-center overflow-hidden rounded-lg border border-[#34404c] bg-white p-5 cursor-zoom-in hover:border-[#7ee2a0] transition-colors"
+                                                        >
+                                                            <img
+                                                                src={experience.image}
+                                                                alt={`${experience.company} logo`}
+                                                                className="max-h-36 w-full object-contain"
+                                                                loading="lazy"
+                                                            />
+                                                        </button>
+                                                    ) : (
+                                                        // Placeholder when there is no logo (not clickable)
+                                                        <div className="flex h-36 w-full items-center justify-center rounded-lg border border-[#34404c] bg-[#151d20]">
+                                                            <Bot size={56} className="text-[#7ee2a0]" />
+                                                        </div>
+                                                    )}
 
                                                 </div>
 
@@ -996,12 +1110,13 @@ function App() {
                                 {/* Detailed project view - Projects tab only */}
                                 {page === 'projects' && selected.subprojects ? (
 
-                                    <div className="space-y-8">
+                                    <div className="space-y-6">
                                         {selected.subprojects.map(project => (
 
+                                            // Each project gets its own card
                                             <div
                                                 key={project.title}
-                                                className="grid gap-6 lg:grid-cols-2"
+                                                className="grid gap-6 rounded-lg border border-[#34404c] bg-[#101318] p-5 md:p-6 lg:grid-cols-2"
                                             >
 
 
