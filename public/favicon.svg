@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Terminal-style favicon: dark window, green "MA" initials and cursor -->
-  <rect x="2" y="2" width="60" height="60" rx="12" fill="#101318" stroke="#7ee2a0" stroke-width="4"/>
-  <text x="32" y="41" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="26" font-weight="700" fill="#7ee2a0">MA</text>
-  <rect x="16" y="47" width="32" height="4" rx="2" fill="#7ee2a0"/>
-</svg>
