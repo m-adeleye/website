@@ -22,8 +22,8 @@ const projects = [
     {
         //---------------------------------------------------------------------------------------Software Development---------------------------------------------------------------------------------------
         name: 'Software Development',
-        tag: 'Docker · Git · Jira',
-        description: 'Software engineering projects and developer tooling.',
+        tag: 'C · Python · XGBoost · GameMaker',
+        description: 'Game engines, open-source work, and machine learning.',
         stack: ['Docker', 'Git', 'Jira'],
         link: '',
         subprojects: [
@@ -33,10 +33,10 @@ const projects = [
                 date: 'September 2026 – November 2026',
                 image: `${import.meta.env.BASE_URL}Angel_of_Death_image_!.png`,
                 description: [
-                    'Developed a procedurally generated, multi-level roguelike dungeon game using C and Python, implementing room navigation, combat, inventory management, and player progression.',
-                    'Designed a modular C game engine with Python integration via ctypes, separating dungeon generation, game logic, and terminal-based user interfaces.',
-                    'Implemented automated unit testing using the Check framework for C and Python\'s unittest, validating game mechanics, controller functionality, and Python-to-C integration.',
-                    'Containerized the development environment using Docker and managed collaborative development through Git and GitHub.'
+                    'Multi-level roguelike with procedurally generated dungeons, room navigation, combat, an inventory, and player progression.',
+                    'Game engine written in C and called from Python through ctypes, with dungeon generation, game logic, and the terminal UI kept in separate modules.',
+                    'Tested both sides: Check for the C engine, and unittest for the Python layer and the Python-to-C calls.',
+                    'Developed in a shared Docker environment, with work coordinated through GitHub.'
                 ],
                 stack: ['C', 'Python', 'ctypes', 'Docker', 'Git', 'GitHub', 'Check', 'unittest']
             },
@@ -47,17 +47,15 @@ const projects = [
                 date: 'September 2025 – December 2025',
                 image: `${import.meta.env.BASE_URL}NLTK_test_results.png`,
                 description: [
-                    'Collaborated on a large-scale software architecture project to enhance the Natural Language Toolkit (NLTK), a widely used open-source Python library for natural language processing.',
+                    'Team project to fix a real issue in NLTK, the open-source Python library for natural language processing.',
 
-                    'Implemented Python-based, object-oriented solutions to resolve missing tokenizer resources, modifying resource discovery and loading logic while maintaining backward compatibility.',
+                    'Fixed missing-tokenizer errors by reworking how NLTK finds and loads its resources, without breaking code that relies on the old behaviour.',
 
-                    'Developed and improved Python packaging and installation workflows, enabling users to install required tokenizer dependencies directly through pip without manual downloads.',
+                    'Packaged the tokenizer data so it installs with pip instead of needing a separate manual download.',
 
-                    'Contributed to automated testing and verification using Pytest, with the team developing 100+ unit and regression tests and reporting 100% coverage for selected functionality.',
+                    'The team wrote 100+ unit and regression tests in Pytest, reaching 100% coverage on the functionality we targeted.',
 
-                    'Collaborated through GitHub feature branches, pull requests, code reviews, and merge conflict resolution, while using Jira and Agile/SCRUM methodologies to coordinate development.',
-
-                    'Submitted the implemented solution as a pull request to the official NLTK repository and published a standalone Python package on PyPI.'
+                    'Opened a pull request against the official NLTK repository and published the fix as a standalone package on PyPI. Work was tracked in Jira and run in Scrum sprints.'
                 ],
                 stack: [
                     'Python',
@@ -78,17 +76,13 @@ const projects = [
                 date: '',
                 image: `${import.meta.env.BASE_URL}OathBreaker_demo.png`,
                 description: [
-                    'Collaborated in a team of 3 developers to design and develop a multiplayer roguelike game using GameMaker Language (GML), JavaScript, and Java.',
+                    'Multiplayer roguelike built by a team of three in GameMaker (GML), with JavaScript and Java.',
 
-                    'Implemented procedural dungeon generation to create randomized room layouts, supporting varied gameplay experiences and replayability.',
+                    'Procedurally generated dungeon layouts, so every run plays differently.',
 
-                    'Designed and developed custom playable characters, gameplay mechanics, and interactive systems to create a unique roguelike experience.',
+                    'Custom playable characters and mechanics, co-op multiplayer, audio, and save files that keep player progress between sessions.',
 
-                    'Integrated persistent file-saving functionality to store player progress and game data across sessions.',
-
-                    'Implemented multiplayer functionality and integrated audio systems to support cooperative gameplay and immersive sound effects.',
-
-                    'Collaborated through Git and GitHub, coordinating feature development, managing source code changes, and integrating contributions from multiple developers.'
+                    'Shared a GitHub repository, split features among the three of us, and merged each other\'s work.'
                 ],
                 stack: [
                     'GML',
@@ -109,17 +103,13 @@ const projects = [
                 date: '',
                 image: `${import.meta.env.BASE_URL}ZenQuest_demo.png`,
                 description: [
-                    'Designed and developed an interactive 2D platformer using GameMaker Language (GML) and JavaScript to promote seven new Zebra Pen Canada product brands through an engaging, gamified experience.',
+                    '2D platformer built in GameMaker (GML) and JavaScript to promote seven new Zebra Pen Canada product brands.',
 
-                    'Developed custom gameplay mechanics, player controls, and interactive environments to integrate product branding into the game experience.',
+                    'Played at industry trade shows by customers and by representatives from other companies.',
 
-                    'Delivered a playable game showcased at industry trade shows, allowing customers and representatives from other companies to interact directly with Zebra Pen Canada products through gameplay.',
+                    'I built the gameplay, controls, and levels around the products. A digital artist made the characters and branded artwork.',
 
-                    'Collaborated with a digital artist to integrate custom visual assets, character designs, and branded environments while maintaining a consistent visual identity.',
-
-                    'Coordinated directly with the Marketing Manager, providing iterative development updates, demonstrating completed features, and incorporating stakeholder feedback through a SCRUM-inspired workflow.',
-
-                    'Balanced gameplay functionality, visual presentation, and marketing objectives to deliver an interactive promotional experience for a commercial audience.'
+                    'Worked directly with the Marketing Manager: regular builds and demos, with their feedback folded into the next iteration.'
                 ],
                 stack: [
                     'GML',
@@ -139,13 +129,11 @@ const projects = [
                 date: 'May 2025 – December 2025',
                 image: `${import.meta.env.BASE_URL}TealBook_ML_Accuracy.png`,
                 description: [
-                    'Developed and refined training datasets for an XGBoost-based machine learning model designed to identify and match entities across inconsistent data records.',
+                    'Built and cleaned training data for an XGBoost model that recognizes when inconsistent records refer to the same entity.',
 
-                    'Performed data preprocessing and feature engineering to improve the quality, consistency, and usefulness of machine learning training inputs.',
+                    'Preprocessing and feature engineering on names, addresses, and jurisdiction fields.',
 
-                    'Contributed to improving entity-matching accuracy from approximately 60% to 90% through training data development and feature refinement.',
-
-                    'Applied supervised machine learning concepts to support model training, evaluation, and iterative improvements to entity-matching performance.'
+                    'Helped improve entity-matching accuracy from about 60% to 90%.'
                 ],
                 stack: [
                     'Python',
@@ -177,17 +165,13 @@ const projects = [
                 date: 'September 2025 – August 2026',
                 image: `${import.meta.env.BASE_URL}Cameras_On_Power_Supply.jpg`,
                 description: [
-                    'Integrated 3 live camera feeds into a Mars Rover Base Station using Python, ROS2, OpenCV, and NiceGUI to enable real-time remote monitoring and operator visibility.',
+                    'Three live camera feeds from the rover\'s NVIDIA Jetson Orin, shown side by side in the base station so operators can see what the rover sees.',
 
-                    'Developed MJPEG streaming endpoints using FastAPI to transmit live camera footage from an NVIDIA Jetson Orin to a browser-based dashboard.',
+                    'ROS2 nodes capture video from USB webcams and an Intel RealSense depth camera. FastAPI streams each feed to the browser as MJPEG.',
 
-                    'Configured ROS2 camera nodes to capture and publish video from multiple USB webcams and an Intel RealSense depth camera.',
+                    'Tracked down frame flickering, colour corruption, and encoding bugs that made the feeds unreliable.',
 
-                    'Diagnosed and resolved frame flickering, colour corruption, and video encoding issues to improve camera feed stability and reliability.',
-
-                    'Containerized camera drivers, ROS2 packages, and dependencies using Docker to support consistent deployment across development environments.',
-
-                    'Designed and integrated a multi-camera dashboard displaying 3 simultaneous video feeds alongside rover telemetry and remote-control interfaces.'
+                    'The feeds sit in the NiceGUI dashboard next to telemetry and rover controls. Camera drivers and ROS2 packages run in Docker.'
                 ],
                 stack: [
                     'Python',
@@ -209,17 +193,13 @@ const projects = [
                 date: 'September 2025 – August 2026',
                 video: `${import.meta.env.BASE_URL}Arm_Motor_Test.mp4`,
                 description: [
-                    'Developed Python-based ROS2 nodes to control a 3-DOF robotic arm using ODrive S1 motor controllers and Xbox joystick inputs for real-time operator control.',
+                    'Python ROS2 nodes that drive a 3-DOF robotic arm from an Xbox controller.',
 
-                    'Integrated three ODrive S1 motor controllers with an NVIDIA Jetson Orin Nano using CAN bus and SocketCAN, enabling independent motor communication and joint control.',
+                    'Three ODrive S1 motor controllers share a CAN bus with an NVIDIA Jetson Orin Nano over SocketCAN, so each joint is controlled independently.',
 
-                    'Implemented ODrive CANSimple protocol commands for motor velocity control, operating state transitions, and CAN node addressing.',
+                    'Uses ODrive\'s CANSimple protocol for velocity commands, state changes, and node addressing.',
 
-                    'Developed joystick input processing with configurable deadzones to filter unintended movements and improve control precision.',
-
-                    'Implemented command timeouts and motor stop functionality to reduce unintended motor operation during communication interruptions or loss of joystick input.',
-
-                    'Integrated motor-control functionality into a modular ROS2 architecture to support communication between joystick inputs, motor drivers, and robotic arm control nodes.'
+                    'Configurable joystick deadzones filter out drift. A command timeout stops the motors if controller input or communication drops out.'
                 ],
                 stack: [
                     'Python',
@@ -239,17 +219,13 @@ const projects = [
                 date: 'September 2025 – August 2026',
                 video: `${import.meta.env.BASE_URL}Dynamixel_Claw_Motor_Test.mp4`,
                 description: [
-                    'Developed Python-based ROS2 motor control nodes to independently operate 3 DYNAMIXEL servo motors through USB serial communication for robotic claw manipulation.',
+                    'Python ROS2 nodes that control the three DYNAMIXEL servos on the rover\'s claw over USB serial, using the DYNAMIXEL SDK and Protocol 2.0.',
 
-                    'Integrated Xbox controller inputs with ROS2 /joy topics, mapping analog joysticks, triggers, and bumpers to real-time, bidirectional motor commands.',
+                    'Xbox controller input arrives on the ROS2 /joy topic. The sticks, triggers, and bumpers each drive a motor in both directions.',
 
-                    'Implemented configurable motor velocities, individual ROS2 command topics, and joystick deadzones to enable precise and responsive motor control.',
+                    'Each motor has its own command topic, plus configurable speeds, velocity limits, and deadzones.',
 
-                    'Utilized the DYNAMIXEL SDK and Protocol 2.0 to configure motor operating modes, enable torque, and transmit velocity commands over serial communication.',
-
-                    'Implemented motor communication diagnostics, device identification, velocity limits, and controlled shutdown procedures to improve system reliability and operational safety.',
-
-                    'Designed a modular ROS2 control architecture separating joystick input processing from motor communication, supporting independent actuator control and easier system integration.'
+                    'Joystick handling and motor communication are separate nodes. The motor node handles device detection, communication diagnostics, and a controlled shutdown.'
                 ],
                 stack: [
                     'Python',
@@ -269,13 +245,11 @@ const projects = [
                 date: 'September 2025 – August 2026',
                 image: `${import.meta.env.BASE_URL}Wifi_Network_Box_Display.jpg`,
                 description: [
-                    'Configured Ubiquiti Rocket M2 wireless networking hardware to establish communication between an Ubuntu Base Station and a Mars Rover powered by an NVIDIA Jetson Orin.',
+                    'Set up the Ubiquiti Rocket M2 radio link between the Ubuntu base station and the rover\'s NVIDIA Jetson Orin.',
 
-                    'Implemented static IP addressing and Ethernet networking across Ubuntu Linux, NVIDIA Jetson Orin, and Ubiquiti networking hardware to support reliable device-to-device communication.',
+                    'Assigned static IPs across the base station, Jetson, and radios, and configured a 2.4 GHz access point with WPA2 and airMAX, powered by 24V passive PoE.',
 
-                    'Configured 2.4 GHz wireless Access Point settings, WPA2 security, and airMAX compatibility while integrating 24V passive Power over Ethernet (PoE) infrastructure.',
-
-                    'Diagnosed and resolved network discovery, routing, and connectivity issues using Linux networking utilities including nmcli, ip, ping, and ARP diagnostics.'
+                    'Debugged discovery, routing, and connectivity problems with nmcli, ip, ping, and ARP.'
                 ],
                 stack: [
                     'Linux',
@@ -297,15 +271,11 @@ const projects = [
                 date: 'September 2025 – August 2026',
                 video: `${import.meta.env.BASE_URL}Drumheller_Rover_Simulation.mp4`,
                 description: [
-                    'Developed a physics-based Mars Rover simulation using Webots and C++ to model rover movement, steering behaviour, and interactions within a virtual environment.',
+                    'Physics-based Mars rover simulation in Webots (C++) that models driving, steering, and how the rover interacts with its environment.',
 
-                    'Implemented joystick-based rover control, translating controller inputs into simulated motor and steering commands for real-time rover navigation.',
+                    'Joystick input passes through ROS2 and becomes motor and steering commands for the simulated rover.',
 
-                    'Integrated Webots with ROS2 to facilitate communication between joystick inputs, control nodes, and simulated rover systems.',
-
-                    'Utilized simulation-based testing to validate rover movement, steering responses, and control logic before deployment onto physical hardware.',
-
-                    'Supported iterative development and debugging of robotic control software in a repeatable virtual environment, reducing reliance on physical rover testing.'
+                    'Lets the team test and debug control code in simulation before running it on the real rover.'
                 ],
                 stack: [
                     'C++',
@@ -325,15 +295,13 @@ const projects = [
                 date: 'September 2025 – August 2026',
                 image: `${import.meta.env.BASE_URL}Basestation_Low_Quality.jpg`,
                 description: [
-                    'Developed a modular Mars Rover Base Station using Python, ROS2, and NiceGUI to provide real-time visualization of rover telemetry, joystick inputs, GPS coordinates, camera feeds, and competition tasks.',
+                    'Web dashboard for the rover built with Python, ROS2, and NiceGUI. Telemetry, controller input, GPS, camera feeds, and competition tasks are all on one screen.',
 
-                    'Designed and implemented an interactive web-based dashboard featuring multi-camera layouts, controller input monitoring, GPS waypoint tracking, and customizable task management interfaces.',
+                    'Exchanges data with the rover hardware and control nodes through ROS2 publishers and subscribers.',
 
-                    'Integrated ROS2 publishers and subscribers to enable communication between rover hardware, control nodes, and the Base Station through standardized ROS2 topics.',
+                    'The ROS2 Humble environment runs in Docker Compose, so every team member works with the same setup.',
 
-                    'Containerized the ROS2 Humble development environment using Docker and Docker Compose, simplifying dependency management and ensuring consistent deployment across team members.',
-
-                    'Organized and maintained a collaborative GitHub repository containing ROS2 packages, Docker configurations, and technical documentation to support development and system integration.'
+                    'I maintain the team\'s GitHub repository of ROS2 packages, Docker configurations, and documentation.'
                 ],
                 stack: [
                     'Python',
@@ -355,15 +323,13 @@ const projects = [
                 date: 'September 2025 – August 2026',
                 image: `${import.meta.env.BASE_URL}Ublox_GPS_Output_Terminal.png`,
                 description: [
-                    'Integrated u-blox ZED-F9P GNSS receivers with NVIDIA Jetson hardware and ROS2, enabling real-time GPS data acquisition, coordinate processing, and rover position tracking.',
+                    'Connected u-blox ZED-F9P GNSS receivers to the rover\'s NVIDIA Jetson. A Python ROS2 node publishes the rover\'s position to the base station.',
 
-                    'Developed Python-based ROS2 functionality to process GPS coordinates and publish positioning data through standardized ROS2 topics for integration with the Mars Rover Base Station.',
+                    'Map features in the base station: live rover position, waypoints, route display, and CSV logging of coordinates.',
 
-                    'Implemented interactive GPS navigation features, including live rover positioning, waypoint creation, route visualization, and CSV-based coordinate logging.',
+                    'Path recording, started and stopped by the operator, that draws where the rover has driven.',
 
-                    'Developed a GPS path-recording system to track and visualize rover movement in real time, supporting user-controlled recording and persistent route visualization.',
-
-                    'Configured Docker Compose environments for GNSS hardware integration, including USB device passthrough, ROS2 networking, and dependency management on NVIDIA Jetson hardware.'
+                    'Runs in Docker Compose with USB passthrough for the receiver and ROS2 networking to the base station.'
                 ],
                 stack: [
                     'Python',
@@ -409,13 +375,13 @@ const projects = [
 
 
                 description: [
-                    'Designed and implemented a 16-bit single-cycle processor using VHDL and Harvard architecture, supporting 11 MIPS-based instructions for arithmetic, memory access, branching, and control flow.',
+                    '16-bit single-cycle processor in VHDL with a Harvard architecture. It runs 11 MIPS-style instructions covering arithmetic, loads and stores, branches, and jumps.',
 
-                    'Developed a hierarchical processor datapath integrating a 16-bit Arithmetic Logic Unit (ALU), 16-register file, control unit, program counter, and separate instruction and data memory.',
+                    'The datapath is built from a 16-bit ALU, a 16-register file, a control unit, a program counter, and separate instruction and data memories.',
 
-                    'Implemented and simulated a 16-instruction test program using VHDL testbenches, verifying arithmetic operations, memory access, conditional branching, and jump instructions.',
+                    'Verified with VHDL testbenches running a 16-instruction test program.',
 
-                    'Debugged branch control timing and next-program-counter selection using Xilinx Vivado waveform analysis, resolving incorrect branching through ALU zero detection and multiplexer logic modifications.'
+                    'Traced incorrect branching in the Vivado waveforms to branch timing and next-PC selection, then fixed it with ALU zero detection and changes to the PC multiplexer logic.'
                 ],
 
                 stack: [
@@ -445,15 +411,15 @@ const experiences = [
         image: `${import.meta.env.BASE_URL}Reynolds_And_Reynolds_Logo.png`,
 
         description: [
-            'Collaborated with a team of 6+ Business Analysts to perform software quality assurance, validate developer changes, and verify application functionality.',
+            'Software QA on a team of 6+ business analysts, validating developer changes before release.',
 
-            'Developed and executed 15+ API test cases per software change using Insomnia, identifying defects and preventing regression issues.',
+            'Wrote and ran 15+ API test cases per change in Insomnia to catch defects and regressions.',
 
-            'Worked closely with 5+ Software Developers to communicate test results, clarify requirements, and ensure software changes aligned with customer needs.',
+            'Worked with 5+ software developers to go over test results and clarify requirements against customer needs.',
 
-            'Maintained Kanban tickets, QA documentation, and testing progress through GitHub to support collaborative development workflows.',
+            'Tracked tickets, test progress, and QA documentation on a GitHub Kanban board.',
 
-            'Contributed to an 83% reduction in regression issues and potential software errors through systematic testing and validation.'
+            'Contributed to an 83% reduction in regression issues and potential software errors.'
         ],
 
         stack: [
@@ -474,15 +440,15 @@ const experiences = [
         image: `${import.meta.env.BASE_URL}TealBook_Logo.png`,
 
         description: [
-            'Collaborated within a four-member development team to improve an XGBoost-based machine learning entity-matching model.',
+            'One of four developers improving an XGBoost entity-matching model.',
 
-            'Developed and refined machine learning features to improve entity matching across inconsistent names, addresses, and jurisdictional information.',
+            'Built features for matching records with inconsistent names, addresses, and jurisdiction information.',
 
-            'Created and reviewed over 11,000 synthetic training candidates using Python and Pandas to support model training and evaluation.',
+            'Generated and reviewed 11,000+ synthetic training candidates with Python and Pandas.',
 
-            'Developed and evaluated model features, contributing to an F1-score improvement from approximately 60% to 90%.',
+            'Contributed to raising the model\'s F1 score from about 60% to 90%.',
 
-            'Coordinated with product and application development teams to gather feedback, evaluate model performance, and support iterative improvements.'
+            'Worked with the product and application development teams on feedback and model evaluation.'
         ],
 
         stack: [
@@ -503,13 +469,11 @@ const experiences = [
         image: `${import.meta.env.BASE_URL}Zebra_Pen_Logo.png`,
 
         description: [
-            'Developed an interactive product promotional platform using GameMaker Language (GML), collaborating with a digital artist to create custom gameplay visuals.',
+            'Built a promotional game in GameMaker (GML) with a digital artist (see ZenQuest under Projects).',
 
-            'Designed and produced digital graphics, promotional videos, and marketing assets for social media campaigns and client presentations.',
+            'Design graphics, promotional videos, and posters for product launches, social media, and client presentations.',
 
-            'Created marketing posters and promotional materials supporting product launches and brand awareness initiatives.',
-
-            'Collaborated with marketing stakeholders to incorporate feedback, refine visual designs, and deliver promotional content aligned with business objectives.'
+            'Revise work based on feedback from the marketing team.'
         ],
 
         stack: [
@@ -650,7 +614,7 @@ function App() {
 
                 <div className="mb-5 flex items-center justify-between text-xs text-slate-500">
                     <span>
-                        <span className="text-[#7ee2a0]">●</span> available for opportunities
+                        <span className="text-[#7ee2a0]">●</span> seeking 8–12 month co-op · May 2027
                     </span>
                     <span>madeleye / v1.0</span>
                 </div>
@@ -709,9 +673,10 @@ function App() {
                                         </h1>
 
                                         <p className="max-w-xl text-sm leading-7 text-[#a7b2c2]">
-                                            I am a Computer Engineering Co-op student who loves
-                                            developing software, robotics, and embedded systems.
-                                            Welcome to my little corner of the internet.
+                                            Fourth-year Computer Engineering co-op student at the
+                                            University of Guelph and Software Lead on the UofG
+                                            Robotics Team. I mostly work on robotics software,
+                                            embedded systems, and the tooling around them.
                                         </p>
                                     </div>
 
@@ -828,20 +793,7 @@ function App() {
                                                     </ul>
 
                                                     {/* Technologies and skills */}
-                                                    <div className="flex flex-wrap gap-2">
-
-                                                        {experience.stack.map((skill) => (
-
-                                                            <span
-                                                                key={skill}
-                                                                className="rounded border border-[#34404c] px-2 py-1 text-xs text-slate-400"
-                                                            >
-                                                                {skill}
-                                                            </span>
-
-                                                        ))}
-
-                                                    </div>
+                                                    <StackLine items={experience.stack} />
 
                                                 </div>
 
@@ -867,9 +819,8 @@ function App() {
                                 </h1>
 
                                 <p className="mb-8 text-sm leading-7 text-[#a7b2c2]">
-                                    I have a passion for Software Development, Robotics Systems, and Embedded Systems.
-                                    Please find my Email, LinkedIn, and Resume.
-                                
+                                    I'm looking for an 8–12 month co-op starting May 2027.
+                                    Email is the best way to reach me.
                                 </p>
 
                                 <div className="grid gap-4 md:grid-cols-2">
@@ -1123,17 +1074,8 @@ function App() {
                                                         ))}
                                                     </ul>
 
-                                                    {/* Technology tags */}
-                                                    <div className="flex flex-wrap gap-2">
-                                                        {project.stack.map(technology => (
-                                                            <span
-                                                                key={technology}
-                                                                className="rounded border border-[#34404c] px-2 py-1 text-xs text-slate-400"
-                                                            >
-                                                                {technology}
-                                                            </span>
-                                                        ))}
-                                                    </div>
+                                                    {/* Technologies used */}
+                                                    <StackLine items={project.stack} />
 
                                                 </div>
 
@@ -1149,16 +1091,7 @@ function App() {
                                             {selected.description}
                                         </p>
 
-                                        <div className="flex flex-wrap gap-2">
-                                            {selected.stack.map(technology => (
-                                                <span
-                                                    key={technology}
-                                                    className="rounded border border-[#34404c] px-2 py-1 text-xs text-slate-400"
-                                                >
-                                                    {technology}
-                                                </span>
-                                            ))}
-                                        </div>
+                                        <StackLine items={selected.stack} />
                                     </>
                                 )}
                             </div>
@@ -1265,6 +1198,15 @@ function Prompt({ command }) {
     );
 }
 
+// Plain-text list of technologies, printed like terminal output instead of tag chips
+function StackLine({ items }) {
+    return (
+        <p className="text-xs leading-6 text-slate-400">
+            <span className="text-[#7ee2a0]">stack:</span> {items.join(' · ')}
+        </p>
+    );
+}
+
 function ProjectGrid({ onSelect}) {
     return (
         <>
@@ -1345,7 +1287,7 @@ function EducationSection() {
                         </p>
                     </div>
 
-                    <span className="rounded border border-[#34404c] px-3 py-2 text-xs text-slate-400">
+                    <span className="text-xs text-slate-400">
                         September 2023 – May 2028
                     </span>
 
@@ -1357,16 +1299,9 @@ function EducationSection() {
                         Concentrations
                     </h4>
 
-                    <div className="flex flex-wrap gap-2">
-                        {['Robotics', 'Software Design'].map(item => (
-                            <span
-                                key={item}
-                                className="rounded border border-[#34404c] px-3 py-2 text-xs text-[#a7b2c2]"
-                            >
-                                {item}
-                            </span>
-                        ))}
-                    </div>
+                    <p className="text-sm text-[#a7b2c2]">
+                        Robotics · Software Design
+                    </p>
                 </div>
 
                 {/* Relevant coursework */}
@@ -1420,38 +1355,22 @@ function SkillsSection() {
                 <span className="text-[#7ee2a0]">/</span>
             </h2>
 
-            {/* Skills grid */}
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {/* Skills, printed as plain terminal output: category on the left, items on the right */}
+            <dl className="grid grid-cols-1 gap-x-8 gap-y-1 border-l border-[#34404c] pl-4 text-sm md:grid-cols-[16rem_1fr] md:gap-y-3">
 
                 {skills.map((group) => (
-                    <div
-                        key={group.category}
-                        className="rounded-lg border border-[#34404c] bg-[#101318] p-5 transition-colors hover:border-[#7ee2a0]"
-                    >
+                    <React.Fragment key={group.category}>
+                        <dt className="mt-3 text-[#7ee2a0] md:mt-0">
+                            {group.category.toLowerCase()}
+                        </dt>
 
-                        {/* Category heading */}
-                        <h3 className="mb-4 text-sm font-semibold text-[#7ee2a0]">
-                            {group.category}
-                        </h3>
-
-                        {/* Skills */}
-                        <div className="flex flex-wrap gap-2">
-
-                            {group.items.map((skill) => (
-                                <span
-                                    key={skill}
-                                    className="rounded border border-[#34404c] px-2 py-1 text-xs text-[#a7b2c2]"
-                                >
-                                    {skill}
-                                </span>
-                            ))}
-
-                        </div>
-
-                    </div>
+                        <dd className="m-0 leading-7 text-[#a7b2c2]">
+                            {group.items.join('  ·  ')}
+                        </dd>
+                    </React.Fragment>
                 ))}
 
-            </div>
+            </dl>
 
         </section>
     );
