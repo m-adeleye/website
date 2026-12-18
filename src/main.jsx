@@ -23,11 +23,45 @@ const projects = [
     {
         //---------------------------------------------------------------------------------------Software Development---------------------------------------------------------------------------------------
         name: 'Software Development',
-        tag: 'C · Python · XGBoost · GameMaker',
-        description: 'Game engines, open-source work, and machine learning.',
-        stack: ['Docker', 'Git', 'Jira'],
+        tag: 'Azure · C · Python · XGBoost · GameMaker',
+        description: 'Cloud apps, game engines, open-source work, and machine learning.',
+        stack: ['Azure', 'Docker', 'Git', 'Jira'],
         link: '',
         subprojects: [
+            {
+                title: 'vCard Contact Database on Microsoft Azure',
+                organization: 'Personal Project',
+                date: 'December 2026',
+                images: [
+                    `${import.meta.env.BASE_URL}Vcard_Database_Contacts.png`,
+                    `${import.meta.env.BASE_URL}Vcard_Database_Login.png`
+                ],
+                description: [
+                    'Personal project to learn Microsoft Azure: a login-protected website where I upload .vcf contact files and search, download, or delete the saved contacts.',
+
+                    'Python parser turns each vCard into a MongoDB document, stored in Azure Cosmos DB for MongoDB (vCore). Importing the same contact again updates it instead of creating a duplicate.',
+
+                    'Python 3.11 API on Azure Functions handles listing, search, upload, .vcf download, and delete, plus a health endpoint that checks packages, settings, and the database connection without exposing secrets.',
+
+                    'Hosted on Azure Static Web Apps with Microsoft sign-in required for every page and API call, and an allow-list of email addresses for access to the data.',
+
+                    'Every push to GitHub runs the Pytest suite in GitHub Actions and deploys to Azure only if the tests pass. Database credentials stay out of the repository in app settings and GitHub secrets.'
+                ],
+                stack: [
+                    'Microsoft Azure',
+                    'Azure Functions',
+                    'Azure Static Web Apps',
+                    'Cosmos DB for MongoDB',
+                    'Python',
+                    'JavaScript',
+                    'HTML/CSS',
+                    'Pytest',
+                    'GitHub Actions',
+                    'Azure CLI'
+                ],
+                link: ''
+            },
+
             {
                 title: 'Roguelike Dungeon Game Engine (Angel of Death)',
                 organization: 'University of Guelph',
@@ -662,7 +696,9 @@ const skills = [
         items: [
             'Git',
             'GitHub',
+            'GitHub Actions',
             'Docker',
+            'Microsoft Azure',
             'Linux',
             'Xcode',
             'Insomnia',
