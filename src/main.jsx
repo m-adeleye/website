@@ -30,14 +30,14 @@ const projects = [
         subprojects: [
             {
                 title: 'vCard Contact Database on Microsoft Azure',
-                organization: 'Personal Project',
+                organization: 'University of Guelph',
                 date: 'December 2026',
                 images: [
                     `${import.meta.env.BASE_URL}Vcard_Database_Contacts.png`,
                     `${import.meta.env.BASE_URL}Vcard_Database_Login.png`
                 ],
                 description: [
-                    'Personal project to learn Microsoft Azure: a login-protected website where I upload .vcf contact files and search, download, or delete the saved contacts.',
+                    'A login-protected website on Microsoft Azure where I upload .vcf contact files and search, download, or delete the saved contacts.',
 
                     'Python parser turns each vCard into a MongoDB document, stored in Azure Cosmos DB for MongoDB (vCore). Importing the same contact again updates it instead of creating a duplicate.',
 
